@@ -1,0 +1,64 @@
+# ========== UNITY GENERATED FOLDERS ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# ========== UNITY GENERATED FILES ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ========== OS FILES ==========
+.DS_Store
+Thumbs.db
+
+# ========== IDE FILES ==========
+.vs/
+.vscode/
+.idea/
+
+# ========== UNITY PACKAGE CACHE ==========
+/Library/PackageCache/
+
+# ========== BUILD FILES ==========
+*.apk
+*.aab
+*.unitypackage
+
+# ========== CRASH REPORTS ==========
+sysinfo.txt
+
+# ========== FIREBASE (LARGE FILES FIX) ==========
+Assets/Firebase/
+
+# ========== OPTIONAL (if using plugins with large files) ==========
+*.zip
+*.rar
+*.7z
+
+# ========== ADDRESSABLES ==========
+/ServerData/
+
+# ========== MEMORY CAPTURE ==========
+*.snap
+
+# ========== DOTNET CACHE ==========
+/obj/
+
+# ========== USER-SPECIFIC ==========
+*.userprefs
